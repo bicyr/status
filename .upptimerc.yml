@@ -34,16 +34,19 @@ sites:
     # read "down" from 18:16Z that day. The sign-in page is where every
     # signed-out arrival lands. The slug stays, so the history carries on.
     # Same change as the Google Cloud probe (bicyr/.github#645).
-    url: https://ami.bicyr.com/sign-in
+    # [ORG-1708, bicyr/.github#1708] /_health since 6 December 2026: the shim
+    # answers the release without waking the container, so ami can sleep when
+    # idle. The release is a regular expression Upptime cannot assert, so this
+    # site rests on its status code.
+    url: https://ami.bicyr.com/_health
     expectedStatusCodes:
       - 200
-    __dangerous__body_down_if_text_missing: "<title>Sign in · Bicyr</title>"
   - name: Cangor
     slug: cangor
-    url: https://cangor.bicyr.com
+    # [ORG-1708, bicyr/.github#1708] /_health, as Ami above.
+    url: https://cangor.bicyr.com/_health
     expectedStatusCodes:
       - 200
-    __dangerous__body_down_if_text_missing: "<title>Bicyr Cangor</title>"
 
 # Upptime is never on the paging path (OD-412 ruling 3). No notification is
 # configured, and the empty allowlist means no repository secret is handed to
