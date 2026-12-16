@@ -82,3 +82,11 @@ status-website:
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
+  # [ORG-1946, bicyr/.github#1946] At phone width the response-time chart, a
+  # card background drawn "contain" at the right, covered the uptime and
+  # response-time text. Below 40rem it becomes a band under the text instead.
+  # `!important`, because the theme's own rule still won over the component's
+  # scoped one without it (checked in Chromium at 375 px, 16 December 2026).
+  customHeadHtml: >-
+    <style>@media (max-width: 40rem) { section.live-status article.graph {
+    background-size: 100% 4rem !important; background-position: bottom !important; padding-bottom: 4.75rem; } }</style>
