@@ -21,6 +21,10 @@ repo: status
 sites:
   - name: bicyr.com
     slug: bicyr-com
+    # [ORG-1973, bicyr/.github#1973] A transparent pixel as the icon: without
+    # one Upptime asks DuckDuckGo for the host's icon, which has none for these
+    # sites and answers 404 on every load. The page looks the same.
+    icon: "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
     url: https://bicyr.com
     expectedStatusCodes:
       - 200
@@ -29,6 +33,10 @@ sites:
     __dangerous__body_down_if_text_missing: 'data-testid="brand-home"'
   - name: Ami
     slug: ami
+    # [ORG-1973, bicyr/.github#1973] A transparent pixel as the icon: without
+    # one Upptime asks DuckDuckGo for the host's icon, which has none for these
+    # sites and answers 404 on every load. The page looks the same.
+    icon: "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
     # ami's `/` renders nothing since bicyr/ami#459 (released 29 September
     # 2026): it answers a 303 to /sign-in or the account, by design, so this
     # read "down" from 18:16Z that day. The sign-in page is where every
@@ -43,6 +51,10 @@ sites:
       - 200
   - name: Cangor
     slug: cangor
+    # [ORG-1973, bicyr/.github#1973] A transparent pixel as the icon: without
+    # one Upptime asks DuckDuckGo for the host's icon, which has none for these
+    # sites and answers 404 on every load. The page looks the same.
+    icon: "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
     # [ORG-1708, bicyr/.github#1708] /_health, as Ami above.
     url: https://cangor.bicyr.com/_health
     expectedStatusCodes:
